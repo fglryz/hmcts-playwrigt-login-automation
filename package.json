@@ -1,0 +1,19 @@
+{
+  "name": "hmcts-playwrigt-login-automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "end-to-end tests": "npx playwright test",
+    "UI Mode": "npx playwright test --ui",
+    "the tests only on Desktop Chrome": "npx playwright test --project=chromium",
+    "debug mode": "npx playwright test --debug"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1"
+  }
+}
